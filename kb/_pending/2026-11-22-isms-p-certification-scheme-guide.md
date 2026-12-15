@@ -17,6 +17,7 @@ candidate:
   found_at:
     - "사용자 제공 PDF(2026-11-22 전달). 표지·목차 확인 결과 실제 자료명은 「정보보호 및 개인정보보호 관리체계(ISMS-P) 인증제도 안내서」, 2024. 7., 과학기술정보통신부·개인정보보호위원회·한국인터넷진흥원 공동(파일명은 'ISMS-P 인증기준 안내서_2024.07'로 되어 있었으나 이는 sources.md 가 적어 둔 것과 같은 파일명 오기이며, 기존 kb/isms-p/1~3-*.md·certification-criteria.md 가 다루는 「ISMS-P 인증기준 안내서(2023.11.)」와는 다른 별개 문서)"
     - "게시판 대조 불가: isms.kisa.or.kr(ISMS-P 누리집)이 2026-11-17 KISA 공지(kisa.or.kr/401/form?postSeq=3799 '서비스 임시 중단 및 인증 현황 안내')로 중단된 상태 지속. KISA 지식플랫폼 안내서 게시판(2060307)·보안가이드 게시판(2060301)에도 이 문서의 재게시본 없음(2026-11-22 재확인, 기존 _pending 검증 기록과 동일)"
+    - "2026-12-16 kb-collector 단서 추가: isms.kisa.or.kr 은 여전히 접속 실패(chrome-error, STATUS null, Playwright page.js). 반면 data.go.kr 은 이번 실행에서 접속 성공(STATUS 200). data.go.kr 데이터 목록 검색(https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=ISMS-P%20인증제도%20안내서)에서 '한국인터넷진흥원_정보보호 및 개인정보보호 관리체계(ISMS_P) 인증 제도 안내서' 파일데이터(PDF, 제공기관 한국인터넷진흥원, 수정일 2026-09-17)를 확인함. 상세 페이지 URL은 목록의 JS 링크라 page.js 로는 추출 안 됨 — 다음 검증 시 이 검색 결과 목록에서 该 항목을 직접 열어 대조할 것. 같은 검색에서 「…인증기준 안내서」(개인정보보호위원회 제공, 수정일 2025-07-28; 한국인터넷진흥원 제공, 수정일 2026-05-18) 두 건도 함께 발견됨 — 이는 kb/isms-p/certification-criteria.md(2023.11.판) 의 개정판 여부 확인용 별도 단서"
   attempts: 1
 ---
 
