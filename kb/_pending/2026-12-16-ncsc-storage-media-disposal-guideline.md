@@ -17,7 +17,8 @@ candidate:
   found_at:
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNsYfHBDSvLeAA55UtgT6j6-A   # 지침·가이드 목록(26건, 2번)
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvEIT2aMCuwtvjVjwG2unnp1G-Wj4uM4WUQoYmZG08NVG   # 게시물 본문, 첨부 sha256 4bddaf39…c5c11c 게시
-  attempts: 0
+    - "2026-12-16 kb-fact-checker 보류: 게시물 제목·작성일·본문 문구·해시값은 일치하나 첨부 PDF 다운로드가 0바이트로 응답해 전문(목적·조문 요지) 대조 불가"
+  attempts: 1
 ---
 
 # 저장매체 보안관리 및 불용처리 지침(2026.12.1부)
@@ -59,3 +60,7 @@ candidate:
 - `kb/guides/ncsc-guides-current-list.md` 의 「국가 사이버보안 기본지침(5.1부 개정) 안내」(6번) — 이 지침의 상위 근거 지침.
 - P02(안전조치, 전자적 저장매체·보조저장매체 관리·파기)와 비슷한 주제지만 적용 대상이 국가·공공기관 한정이라 S09 로 분류.
 - ISMS-P 인증기준 중 매체 보안·폐기 관련 통제항목(항목 번호는 이번에 확인하지 않음).
+
+## 보류 사유
+
+- 2026-12-16 kb-fact-checker (1회): 게시판 목록(2번, 지침, 2026.11.26)·게시물 본문("12.1부로 … 시행")·첨부 파일명·게시 해시값(4bddaf39…c5c11c)은 직접 열어 일치를 확인했다. 그러나 첨부 다운로드(api/usr/bbs/downloadFile)가 클라우드 환경에서 200 응답에 0바이트를 돌려줘 전문을 열지 못했다. 목적·목차·장별 요지·근거 조문이 수집 단계 기록에만 의존하므로 통과시키지 않는다. 다음 시도는 PC 브라우저로 첨부를 받아 sha256 대조 후 조문 요지를 확인할 것. 첨부를 끝내 열지 못하면 장별 요지를 지우고 게시 정보만으로 통과시키는 방안 검토.
