@@ -1,6 +1,6 @@
 ﻿# 지식베이스 목록
 
-마지막 갱신: 2026-11-22 (클라우드 주간 갱신: 검증 13건 — 통과 11, 수정 후 통과 1, 보류 0, 기각 1. reports/2026-11-22.md)
+마지막 갱신: 2026-12-16 (주간 전수 점검: 검증 19건 — 통과 5, 수정 후 통과 13, 보류 1. reports/2026-12-16.md)
 
 수시 반영(2026-11-29): 인증 고시 일부개정고시안(개정안, 현행 아님) 1건 — laws/isms-p-certification-notice-amendment-draft.md. 위 마지막 갱신은 전수 점검 기준이다.
 
@@ -22,22 +22,25 @@
 | laws | [신용정보의 이용 및 보호에 관한 법률 (개인신용정보 관련 조항)](laws/credit-information-act.md) | 법률 | 법률 제21445호 (2026. 3. 10., 타법개정) | 시행 2026-09-11 | 2026-11-15 |
 | laws | [정보통신기반 보호법](laws/ciip-act.md) | 법률 | 법률 제20068호 (2024. 1. 23., 일부개정) | 시행 2025-01-24 | 2026-11-15 |
 | laws | [정보통신망 이용촉진 및 정보보호 등에 관한 법률 시행규칙](laws/network-act-enforcement-rule.md) | 시행규칙 | 과학기술정보통신부령 제71호 (2021. 3. 31., 일부개정) | 시행 2021-03-31 | 2026-11-21 |
+| laws | [정보통신망법 제45조의5(정보보호수준 평가) 신설 — 시행예정, 현행 아님](laws/network-act-security-level-evaluation-2027.md) | 법률 | 법률 제21500호 | 시행예정 2027-04-01 | 2026-12-16 |
+| laws | [개인정보 보호법 제32조의2① 단서(ISMS-P 인증 의무화) — 시행예정, 현행 아님](laws/pipa-isms-certification-mandatory-2027.md) | 법률 | 법률 제21445호 | 시행예정 2027-07-01 | 2026-12-16 |
 | isms-p | [ISMS-P 인증기준 및 인증기준 안내서 (2023.11.)](isms-p/certification-criteria.md) | 인증기준 | 해당없음(안내서, 고시 제2023-8호 기준) | 게시 2024-01-17 | 2026-11-15 |
 | isms-p | [ISMS-P 인증기준 1. 관리체계 수립 및 운영 (16개)](isms-p/1-management-system.md) | 인증기준 | - | 게시 2024-01-17 | 2026-11-15 |
 | isms-p | [ISMS-P 인증기준 2. 보호대책 요구사항 (64개)](isms-p/2-protection-measures.md) | 인증기준 | - | 게시 2024-01-17 | 2026-11-15 |
 | isms-p | [ISMS-P 인증기준 3. 개인정보 처리 단계별 요구사항 (21개)](isms-p/3-personal-info-lifecycle.md) | 인증기준 | - | 게시 2024-01-17 | 2026-11-15 |
+| isms-p | [정보보호 및 개인정보보호 관리체계(ISMS-P) 인증제도 안내서 (2024.7.)](isms-p/isms-p-certification-scheme-guide.md) | 가이드라인 | 해당없음 | 발행 2024.7. | 2026-12-16 |
 | guides | [제로트러스트 가이드라인 2.0](guides/zero-trust-guideline.md) | 가이드라인 | - | 게시 2024-12-03 | 2026-11-15 |
 | guides | [주요정보통신기반시설 기술적 취약점 분석·평가 방법 상세가이드](guides/ciip-technical-vulnerability-assessment-guide.md) | 가이드라인 | - | 게시 2025-12-24 | 2026-11-15 |
 | guides | [주요정보통신기반시설 관리·물리적 취약점 분석·평가 방법 안내서](guides/ciip-managerial-physical-vulnerability-assessment-guide.md) | 가이드라인 | - | 게시 2025-12-24 | 2026-11-15 |
 | guides | [인공지능(AI) 보안 안내서](guides/ai-security-guide.md) | 가이드라인 | - | 게시 2025-12-10 | 2026-11-15 |
 | guides | [에이전틱 AI 제로트러스트 안내서](guides/agentic-ai-zero-trust-guide.md) | 가이드라인 | - | 게시 2026-11-06 | 2026-11-15 |
-| guides | [국가사이버안보센터 지침·가이드 현행 목록](guides/ncsc-guides-current-list.md) | 목록 | - | 게시 2026-11-16 | 2026-11-22 |
+| guides | [국가사이버안보센터 지침·가이드 현행 목록](guides/ncsc-guides-current-list.md) | 목록 | - | 게시 2026-11-27 | 2026-12-16 |
 | guides | [국가 망 보안체계(N2SF) 보안가이드라인 1.0](guides/n2sf-security-guideline.md) | 가이드라인 | - | 게시 2025-09-30 | 2026-11-15 |
 | guides | [정보통신분야 침해사고 대응 안내서(개정본)](guides/incident-response-guide.md) | 가이드라인 | - | 게시 2025-08-29 | 2026-11-15 |
 | guides | [침해사고 분석절차 안내서](guides/incident-analysis-procedure.md) | 가이드라인 | - | 게시 2016-02-24 | 2026-11-15 |
 | guides | [랜섬웨어 대응 가이드('23년 개정본)](guides/ransomware-response-guide.md) | 가이드라인 | - | 게시 2023-08-02 | 2026-11-15 |
-| guides | [KISA 보호나라 보고서/가이드 게시판 현행 목록](guides/boho-guides-current-list.md) | 목록 | - | 게시 2026-10-28 | 2026-11-15 |
-| guides | [한국인터넷진흥원 현행 가이드라인·안내서 목록](guides/kisa-guides-current-list.md) | 가이드라인 | - | 게시 2026-11-06 | 2026-11-15 |
+| guides | [KISA 보호나라 보고서/가이드 게시판 현행 목록](guides/boho-guides-current-list.md) | 목록 | - | 게시 2026-12-11 | 2026-12-16 |
+| guides | [한국인터넷진흥원 현행 가이드라인·안내서 목록](guides/kisa-guides-current-list.md) | 가이드라인 | - | 게시 2026-12-09 | 2026-12-16 |
 | guides | [과학기술정보통신부 정보보호 가이드 발표 목록](guides/msit-guides-current-list.md) | 정책자료 | - | 게시 2026-03-05 | 2026-11-15 |
 | guides | [AI 보안 레드티밍 가이드](guides/ai-security-red-teaming-guide.md) | 가이드라인 | - | 게시 2026-07-08 | 2026-11-21 |
 | guides | [AI 보안위협 대응 매뉴얼](guides/ai-security-threat-manual.md) | 가이드라인 | - | 게시 2026-07-08 | 2026-11-21 |
@@ -45,6 +48,8 @@
 | guides | [OT 환경의 제로트러스트 적용 안내서](guides/ot-zero-trust-guide.md) | 가이드라인 | - | 게시 2025-12-22 | 2026-11-21 |
 | guides | [국가ㆍ공공기관 AI보안 가이드북 (2.0)](guides/public-ai-security-guidebook.md) | 가이드라인 | - | 게시 2025-12-10 | 2026-11-21 |
 | guides | [제로트러스트 성숙도 모델 해설서](guides/zero-trust-maturity-model-commentary.md) | 가이드라인 | - | 게시 2025-12-18 | 2026-11-21 |
+| guides | [AI 에이전트·업무 자동화 도구 보안수칙](guides/boho-ai-agent-security-rules.md) | 가이드라인 | - | 게시 2026-11-23 | 2026-12-16 |
+| guides | [민간 양자내성암호 전환 가이드(초안)](guides/kisa-pqc-transition-guide-draft.md) — 초안·의견수렴 중, 현행 아님 | 가이드라인 | - | 게시 2026-12-09 | 2026-12-16 |
 | pipc | [개인정보위 현행 안내서 목록 (안내서 게시판 기준)](pipc/pipc-guides-current-list.md) | 가이드라인 | - | 게시 2026-11-05 | 2026-11-15 |
 | pipc | [개인정보의 안전성 확보조치 기준 안내서(2026.11.)](pipc/safety-measures-guide.md) | 가이드라인 | - | 게시 2026-11-05 | 2026-11-15 |
 | pipc | [개인정보 보호책임자 지정·신고 실무 매뉴얼(2026.9.)](pipc/pipc-guide-cpo-designation-manual.md) | 가이드라인 | - | 게시 2026-09-15 | 2026-11-15 |
@@ -72,6 +77,16 @@
 | pipc | [개인정보관리 전문기관 지정 안내서 및 신청 관련 양식](pipc/pipc-guide-mydata-specialist-agency.md) | 가이드라인 | - | 게시 2026-11-05 | 2026-11-15 |
 | pipc | [생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서(2025.8.)](pipc/pipc-guide-generative-ai-privacy.md) | 가이드라인 | - | 게시 2025-08-22 | 2026-11-21 |
 | pipc | [공공 AX 프라이버시 보호 안내서(2026.7.)](pipc/pipc-guide-public-ax-privacy.md) | 가이드라인 | - | 게시 2026-08-31 | 2026-11-21 |
+| threats | [최근 침해사고 급증에 따른 기업 보안점검 권고 (2026-12-14)](threats/kisa-enterprise-security-check-2026-12-14.md) | 보안공지 | - | 게시 2026-12-14 | 2026-12-16 |
+| threats | [텔레그램 Mini App 악용 계정탈취 피싱 주의 권고 (2026-12-12)](threats/kisa-telegram-miniapp-phishing.md) | 보안공지 | - | 게시 2026-12-12 | 2026-12-16 |
+| threats | [Citrix 제품 보안 업데이트 권고 (2026-12-11)](threats/kisa-citrix-2026-12-11.md) | 보안공지 | - | 게시 2026-12-11 | 2026-12-16 |
+| threats | [F5 제품 보안 업데이트 권고 (2026-12-11)](threats/kisa-f5-2026-12-11.md) | 보안공지 | - | 게시 2026-12-11 | 2026-12-16 |
+| threats | [Microsoft IIS 보안 업데이트 권고 (CVE-2026-105519, 2026-12-11)](threats/kisa-ms-iis-cve-2026-105519.md) | 보안공지 | - | 게시 2026-12-11 | 2026-12-16 |
+| threats | [Palo Alto Networks 제품 보안 업데이트 권고 (2026-12-11)](threats/kisa-paloalto-2026-12-11.md) | 보안공지 | - | 게시 2026-12-11 | 2026-12-16 |
+| threats | [Fortinet 제품 보안 업데이트 권고 (2026-12-10)](threats/kisa-fortinet-2026-12-10.md) | 보안공지 | - | 게시 2026-12-10 | 2026-12-16 |
+| threats | [Linux 커널 보안 업데이트 권고 (2026-12-10, 2026-12-11 CVE 추가)](threats/kisa-linux-kernel-2026-12-10.md) | 보안공지 | - | 게시 2026-12-10 | 2026-12-16 |
+| threats | [MS 12월 보안 위협에 따른 정기 보안 업데이트 권고 (2026년 12월)](threats/kisa-ms-december-2026-security-update.md) | 보안공지 | - | 게시 2026-12-09 | 2026-12-16 |
+| threats | [Atlassian 제품 보안 업데이트 권고 (2026-12-08)](threats/kisa-atlassian-2026-12-08.md) | 보안공지 | - | 게시 2026-12-08 | 2026-12-16 |
 | threats | [VMware 제품 보안 업데이트 권고 (2026-11-20)](threats/kisa-vmware-2026-11-20.md) | 보안공지 | - | 게시 2026-11-20 | 2026-11-22 |
 | threats | [F5 제품 보안 업데이트 권고 (2026-11-19)](threats/kisa-f5-2026-11-19.md) | 보안공지 | - | 게시 2026-11-19 | 2026-11-22 |
 | threats | [NGINX 제품 보안 업데이트 권고 (2026-11-19)](threats/kisa-nginx-2026-11-19.md) | 보안공지 | - | 게시 2026-11-19 | 2026-11-22 |
