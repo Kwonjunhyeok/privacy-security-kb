@@ -17,13 +17,6 @@ verified:
     - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323
     - https://www.boho.or.kr/kr/bbs/list.do?menuNo=205021&bbsId=B0000127
     - https://www.boho.or.kr/common/cmm/fms/FileDown.do?atchFileId=oRW1jQ9iSW1AIQtLJ0Yx0yBefpW6TYeJ7WprMOBJpAM&fileSn=1&bbsId=B0000127
-candidate:
-  kind: new
-  target_path: kb/guides/ai-agent-security-rules.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/list.do?menuNo=205021&bbsId=B0000127   # 보고서/가이드 게시판, 번호 1564 (TLP:CLEAR)
-    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323   # 게시물 본문(전문 게재)
-  attempts: 0
 ---
 
 # AI 에이전트·업무 자동화 도구 보안수칙

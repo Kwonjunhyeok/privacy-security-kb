@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73319&menuNo=205020
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-paloalto-2026-12-11.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73319&menuNo=205020
-  attempts: 0
 ---
 
 # Palo Alto Networks 제품 보안 업데이트 권고 (2026-12-11)

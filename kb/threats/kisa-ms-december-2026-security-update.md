@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73308&menuNo=205020
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-ms-december-2026-security-update.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73308&menuNo=205020
-  attempts: 0
 ---
 
 # MS 12월 보안 위협에 따른 정기 보안 업데이트 권고 (2026년 12월)

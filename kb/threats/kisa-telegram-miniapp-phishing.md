@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73324&menuNo=205020
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-telegram-miniapp-phishing-2026-12-12.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73324&menuNo=205020
-  attempts: 0
 ---
 
 # 텔레그램 Mini App 악용 계정탈취 피싱 주의 권고 (2026-12-12)

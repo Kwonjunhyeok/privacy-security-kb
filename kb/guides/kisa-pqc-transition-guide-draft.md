@@ -17,13 +17,6 @@ verified:
     - https://www.kisa.or.kr/2060305/form?postSeq=15
     - https://www.kisa.or.kr/2060307
     - https://www.kisa.or.kr/post/fileDownload?menuSeq=2060305&postSeq=15&attachSeq=1&lang_type=KO
-candidate:
-  kind: new
-  target_path: kb/guides/pqc-transition-guide.md
-  found_at:
-    - https://www.kisa.or.kr/2060307   # 안내서 게시판, 번호 70(총 70건, 직전 검증 2026-11-15 당시 69건)
-    - https://www.kisa.or.kr/2060305/form?postSeq=15
-  attempts: 0
 ---
 
 # 민간 양자내성암호 전환 가이드(초안)

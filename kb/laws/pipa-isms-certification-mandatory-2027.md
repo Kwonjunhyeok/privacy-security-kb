@@ -17,14 +17,6 @@ verified:
     - https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283839&chrClsCd=010202&urlMode=lsInfoP&efYd=20270701&ancYnChk=0   # 시행예정 본문·부칙 제1조
     - https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283839&efYd=20270701&chrClsCd=010202   # 같은 법령 본문 화면 표제 [시행 2027. 7. 1.] [법률 제21445호]
     - https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283839&chrClsCd=010202&urlMode=lsInfoP&efYd=20260911&ancYnChk=0   # 현행(2026-09-11) 본문 대비
-candidate:
-  kind: new
-  target_path: kb/laws/pipa-isms-certification-mandatory-2027.md
-  found_at:
-    - "https://www.law.go.kr/LSW/lsSc.do?menuId=1&query=개인정보 보호법 — 검색결과 목록에 '개인정보 보호법 2026.3.10. 법률 제21445호 시행일자 2027.7.1. 일부개정' 행이 현행 시행일자(2026-09-11) 행과 별도로 존재함(법령 ID 283839, lawInfoPop 'N' 플래그 = 미시행)"
-    - "https://www.law.go.kr/lsInfoP.do?lsiSeq=283839&efYd=20270701&chrClsCd=010202 — 부칙 제1조(시행일): '이 법은 공포 후 6개월이 경과한 날부터 시행한다. 다만, 제32조의2제1항 단서 및 제75조제2항제15호의 개정규정은 2027년 7월 1일부터 시행한다.' 본문에 제32조의2① 단서(개정 2026.3.10. 추가분) 수록"
-    - "https://www.law.go.kr/lsInfoP.do?lsiSeq=283839&efYd=20260911&chrClsCd=010202 — 현행(2026-09-11 시행) 조문 비교. 제32조의2①은 단서 없이 '인증할 수 있다'만 표시되고, 같은 조문 아래에 단서 추가분과 '[시행일: 2027. 7. 1.] 제75조제2항제15호' 태그가 함께 표시되어 시행 전임을 확인"
-  attempts: 0
 ---
 
 ## 개요

@@ -16,13 +16,6 @@ verified:
   sources:
     - https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=285199&chrClsCd=010202&urlMode=lsInfoP&efYd=20270401&ancYnChk=0   # 시행예정 본문·부칙<법률 제21500호> 제1조
     - https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285199&efYd=20270401&chrClsCd=010202   # 같은 법령 본문 화면 표제 [시행 2027. 4. 1.] [법률 제21500호]
-candidate:
-  kind: new
-  target_path: kb/laws/network-act-security-level-evaluation-2027.md
-  found_at:
-    - "https://www.law.go.kr/LSW/lsSc.do?menuId=1&query=정보통신망 이용촉진 및 정보보호 — 검색결과 목록에 '정보통신망 이용촉진 및 정보보호 등에 관한 법률 2026.3.31. 법률 제21500호 시행일자 2027.4.1. 일부개정' 행이 현행 추적 중인 제21988호(2026-10-02 시행)와 별도로 존재함(법령 ID 285199, lawInfoPop 'N' 플래그 = 미시행)"
-    - "https://www.law.go.kr/lsInfoP.do?lsiSeq=285199&efYd=20270401&chrClsCd=010202 — 부칙<법률 제21500호, 2026.3.31.> 제1조(시행일): '이 법은 공포 후 6개월이 경과한 날부터 시행한다. 다만, 제45조의5 및 제76조제2항제6호의4의 개정규정은 공포 후 1년이 경과한 날부터 시행한다.' 제45조의5 전문 [본조신설 2026.3.31.] 확인, 제76조제2항6호의4 '제45조의5제3항에 따른 자료제출 요구에 대하여 자료제출을 거부하거나 거짓의 자료를 제출한 자' 확인"
-  attempts: 0
 ---
 
 ## 개요

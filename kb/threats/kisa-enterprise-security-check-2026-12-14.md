@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73325&menuNo=205020
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-enterprise-security-check-2026-12-14.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73325&menuNo=205020
-  attempts: 0
 ---
 
 # 최근 침해사고 급증에 따른 기업 보안점검 권고 (2026-12-14)
