@@ -9,6 +9,10 @@ published_date: "2026-12-09"
 source_url: https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73308&menuNo=205020
 status: 현행
 verified:
+  date: 2026-12-16
+  by: kb-fact-checker
+  sources:
+    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&nttId=73308&menuNo=205020
 candidate:
   kind: new
   target_path: kb/threats/kisa-ms-december-2026-security-update.md
