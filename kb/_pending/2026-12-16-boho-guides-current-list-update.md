@@ -11,6 +11,11 @@ topics: [S08]
 source_url: https://www.boho.or.kr/kr/bbs/list.do?menuNo=205021&bbsId=B0000127
 status: 현행
 verified:
+  date: 2026-12-16
+  by: kb-fact-checker
+  sources:
+    - https://www.boho.or.kr/kr/bbs/list.do?menuNo=205021&bbsId=B0000127
+    - https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323
 candidate:
   kind: revision
   replaces: kb/guides/boho-guides-current-list.md
@@ -47,3 +52,10 @@ candidate:
 ## 연관
 
 - kb/_pending/2026-12-16-boho-ai-agent-security-rules.md (1564번 게시물, 요약 초안)
+
+## 검증 기록
+
+- 2026-12-16 | kb-fact-checker | 판정: 통과 (변경분만 검증)
+  - 게시판 목록 1쪽 재확인: "총 게시물 1,565 건", 1565 Goddamn 랜섬웨어 분석 보고서(2026-12-11), 1564 AI 에이전트·업무 자동화 도구 보안수칙(2026-11-23), 1563 Akira 랜섬웨어 분석 보고서(2026-11-20), 1562 Gunra 랜섬웨어 분석 보고서(2026-10-28) — 초안 값과 일치.
+  - 1564번 게시물 본문·첨부 PDF 대조(요약 초안 2026-12-16-boho-ai-agent-security-rules.md 검증 기록 참고). 분류 S08 적정.
+  - 본 범위: 목록 1쪽만. 기존 93행(1~1562번)은 이번에 다시 대조하지 않음 — 기존 2026-11-15 검증 유지.

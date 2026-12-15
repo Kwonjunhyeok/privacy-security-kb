@@ -11,6 +11,12 @@ topics: [S03]
 source_url: https://www.kisa.or.kr/2060307
 status: 현행
 verified:
+  date: 2026-12-16
+  by: kb-fact-checker
+  sources:
+    - https://www.kisa.or.kr/2060307
+    - https://www.kisa.or.kr/2060207
+    - https://www.kisa.or.kr/2060305/form?postSeq=15
 candidate:
   kind: revision
   replaces: kb/guides/kisa-guides-current-list.md
@@ -39,9 +45,17 @@ candidate:
 
 | 분류 | 자료명 (게시판 제목 그대로) | 게시판 | 등록일 | 비고 |
 |---|---|---|---|---|
-| S03 | [민간 양자내성암호 전환 가이드(초안)](https://www.kisa.or.kr/2060305/form?postSeq=15) | 안내서 70번 | 2026-12-09 | 신규. 게시물 본문 "초안을 마련하였습니다". 의견수렴 기간·제출처 문구는 본문에서 확인하지 못함(확인필요). 확정판이 게시되면 그 판을 게시 중 표로 올린다 |
+| S03 | [민간 양자내성암호 전환 가이드(초안)](https://www.kisa.or.kr/2060305/form?postSeq=15) | 안내서 70번 | 2026-12-09 | 신규. 게시물 본문 "초안을 마련하였습니다". 의견수렴 기간·제출처 문구는 게시물·첨부 원문 모두 없음(확인필요). 첨부 표지 "Draft / 2026.12.". 확정판이 게시되면 그 판을 게시 중 표로 올린다 |
 
 ## 연관 (추가)
 
 - kb/_pending/2026-12-16-kisa-pqc-transition-guide-draft.md (안내서 70번 게시물, 초안)
-- kb/guides/ncsc-guides-current-list.md 의 「국가ㆍ공공기관 양자내성암호 전환 가이드북」(Draft)(2026.11) — 같은 PQC 전환 주제의 공공기관용 Draft. 같은 자료인지는 확인필요.
+- kb/guides/ncsc-guides-current-list.md 의 「국가ㆍ공공기관 양자내성암호 전환 가이드북」(Draft)(2026.11) — 같은 PQC 전환 주제의 공공기관용 Draft. 발행 기관(국가사이버안보센터)·대상·분량(266쪽 vs 100쪽)이 달라 별개 자료.
+
+## 검증 기록
+
+- 2026-12-16 | kb-fact-checker | 판정: 수정 후 통과 (변경분만 검증)
+  - 안내서 게시판 1쪽: "총 70건", 70번 민간 양자내성암호 전환 가이드(초안) 2026-12-09, 69번 5G 특화망 보안 안내서 2026-03-18 확인. 게시물(postSeq=15) 분류 "암호 기술", 첨부 PDF 표지 Draft 2026.12. 확인.
+  - 가이드라인 게시판 1쪽: "총 77건", 77번 에이전틱 AI 제로트러스트 안내서 2026-11-06 — 변동 없음 확인.
+  - 수정: 초안 절 비고의 의견수렴 문구 확인 결과 반영, NCSC 가이드북을 별개 자료로 정리.
+  - 본 범위: 두 게시판 1쪽만. 기존 「게시 중」·「이전 판 제외」·「개인정보위 발간 자료의 KISA 게시본」 표는 다시 대조하지 않음(2026-11-15 검증 유지).
