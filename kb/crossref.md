@@ -12,7 +12,9 @@ ISMS-P 인증기준 항목을 축으로 관련 법 조항, 가이드, 처분 사
 |---|---|---|---|---|
 | - | 개인정보 보호법 제31조 ([pipa](laws/pipa.md)) ↔ 시행령 제32조제4항 ([pipa-enforcement-decree](laws/pipa-enforcement-decree.md)) | - | - | - |
 | [2.11.5 사고 대응 및 복구](isms-p/2-protection-measures.md) | 개인정보 보호법 제34조 ([pipa](laws/pipa.md)) ↔ 시행령 제39조의2·제39조의3 ([pipa-enforcement-decree](laws/pipa-enforcement-decree.md)) | [개인정보 유출등 대응 안내서(2026.9.)](pipc/pipc-guide-breach-response.md) | - | - |
-| - | 개인정보 보호법 제64조의2 (제6항 투자 감경) ([pipa](laws/pipa.md)) ↔ 시행령 제60조의2제5항, 별표 1의5 ([pipa-enforcement-decree](laws/pipa-enforcement-decree.md)) | [과징금 투자감경제도 안내서](pipc/pipc-guide-penalty-investment-reduction.md) | - | [유출·침해 사건 신속 조사 및 조사역량 강화 방안](threats/2026-10-02-pipc-breach-investigation-reform.md) |
+| - | 개인정보 보호법 제64조의2 (제6항 투자 감경) ([pipa](laws/pipa.md)) ↔ 시행령 제60조의2제5항, 별표 1의5 ([pipa-enforcement-decree](laws/pipa-enforcement-decree.md)) | [과징금 투자감경제도 안내서](pipc/pipc-guide-penalty-investment-reduction.md) (안전성 확보조치 기준 제4조~제9조를 추가 안전조치 판단의 기준선으로 인용, [safety-measures-standard](laws/safety-measures-standard.md)) | - | [유출·침해 사건 신속 조사 및 조사역량 강화 방안](threats/2026-10-02-pipc-breach-investigation-reform.md) |
+| - | 개인정보 보호법 제15조·제21조·제26조·제28조의8·제35조~제37조·제37조의2 ([pipa](laws/pipa.md)) | [에이전틱 AI 개인정보 처리 안내서(2026.12.)](pipc/pipc-guide-agentic-ai-privacy.md) ↔ [에이전틱 AI 제로트러스트 안내서](guides/agentic-ai-zero-trust-guide.md) | - | - |
+| - | 개인정보 보호법 제29조·제33조 ([pipa](laws/pipa.md)) ↔ 안전성 확보조치 기준 제4조·제18조 ([safety-measures-standard](laws/safety-measures-standard.md)) | [AI 프라이버시 리스크 관리 모델(2026.12. 개정)](pipc/pipc-guide-ai-privacy-risk-model.md) ↔ [영향평가 수행안내서](pipc/pipc-guide-pia-manual.md) | - | - |
 | - | 개인정보 보호법 제28조의2~제28조의5 ([pipa](laws/pipa.md)) | [가명정보 처리 가이드라인(2026.3.)](pipc/pseudonymization-guideline.md) | - | - |
 | - | 개인정보 보호법 제28조의8제1항제5호, 제28조의9 ([pipa](laws/pipa.md)) | - | - | [영국 동등성 인정 검토 착수](threats/2026-10-01-pipc-uk-adequacy-review.md) |
 | - | 개인정보 보호법 제25조의2제2항 ([pipa](laws/pipa.md)) | - | - | [스마트 글래스 이용 시 유의사항](threats/2026-11-09-pipc-smart-glasses.md) |
