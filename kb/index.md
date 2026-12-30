@@ -6,6 +6,8 @@
 
 수시 반영(2026-12-29): 개인정보위 신규 안내서 3건(신규 2, 보완 1)과 현행 안내서 목록 부분 갱신 — reports/2026-12-29.md.
 
+수시 반영(2026-12-30): 개인정보위 「한 눈에 보는 개인정보 보호법 Q&A(2026. 12.)」 1건과 현행 안내서 목록 부분 갱신 — reports/2026-12-30.md.
+
 시행예정 문서(laws/pipa-amendment-21910.md)는 2027-03-09 전까지 현행 근거가 아니다. 현행 개인정보 보호법은 laws/pipa.md(법률 제21445호)다.
 
 분류별 가이드·안내서 목록은 [catalog.md](catalog.md) 를 본다.
@@ -52,7 +54,7 @@
 | guides | [제로트러스트 성숙도 모델 해설서](guides/zero-trust-maturity-model-commentary.md) | 가이드라인 | - | 게시 2025-12-18 | 2026-11-21 |
 | guides | [AI 에이전트·업무 자동화 도구 보안수칙](guides/boho-ai-agent-security-rules.md) | 가이드라인 | - | 게시 2026-11-23 | 2026-12-16 |
 | guides | [민간 양자내성암호 전환 가이드(초안)](guides/kisa-pqc-transition-guide-draft.md) — 초안·의견수렴 중, 현행 아님 | 가이드라인 | - | 게시 2026-12-09 | 2026-12-16 |
-| pipc | [개인정보위 현행 안내서 목록 (안내서 게시판 기준)](pipc/pipc-guides-current-list.md) | 가이드라인 | - | 게시 2026-12-28 | 2026-12-29 |
+| pipc | [개인정보위 현행 안내서 목록 (안내서 게시판 기준)](pipc/pipc-guides-current-list.md) | 가이드라인 | - | 게시 2026-12-29 | 2026-12-30 |
 | pipc | [개인정보의 안전성 확보조치 기준 안내서(2026.11.)](pipc/safety-measures-guide.md) | 가이드라인 | - | 게시 2026-11-05 | 2026-11-15 |
 | pipc | [개인정보 보호책임자 지정·신고 실무 매뉴얼(2026.9.)](pipc/pipc-guide-cpo-designation-manual.md) | 가이드라인 | - | 게시 2026-09-15 | 2026-11-15 |
 | pipc | [개인정보 처리 통합 안내서(2025.7.)_파일수정게시](pipc/pipc-guide-integrated-processing.md) | 가이드라인 | - | 게시 2025-07-14 | 2026-11-15 |
@@ -61,6 +63,7 @@
 | pipc | [과징금 투자감경제도 안내서](pipc/pipc-guide-penalty-investment-reduction.md) | 가이드라인 | - | 게시 2026-09-11 | 2026-12-29 |
 | pipc | [에이전틱 AI 개인정보 처리 안내서](pipc/pipc-guide-agentic-ai-privacy.md) | 가이드라인 | - | 게시 2026-12-28 | 2026-12-29 |
 | pipc | [안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델](pipc/pipc-guide-ai-privacy-risk-model.md) | 가이드라인 | - | 게시 2026-12-28 | 2026-12-29 |
+| pipc | [한 눈에 보는 개인정보 보호법 Q&A(2026. 12.)](pipc/pipc-guide-privacy-act-qna.md) | 가이드라인 | - | 게시 2026-12-29 | 2026-12-30 |
 | pipc | [개인정보 유출등 대응 안내서(2026.9.)](pipc/pipc-guide-breach-response.md) | 가이드라인 | - | 게시 2026-09-11 | 2026-11-15 |
 | pipc | [가명정보 처리 가이드라인 (2026.3. 개정)](pipc/pseudonymization-guideline.md) | 가이드라인 | - | 게시 2026-03-31 | 2026-11-13 |
 | pipc | [개인정보위 처분 — ㈜락앤락·㈜유베이스·썬포토㈜ 안전조치 의무 위반 (과징금 7억 100만 원)](pipc/pipc-disposition-2026-07-08-locknlock.md) | 처분 | - | 의결 2026-07-08, 게시 2026-07-08 | 2026-11-15 |

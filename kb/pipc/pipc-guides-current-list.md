@@ -5,13 +5,14 @@ doc_type: 가이드라인
 issuer: 개인정보보호위원회
 promulgation_no: 해당없음
 effective_date: 해당없음
-published_date: 2026-12-28   # 게시판 최신 게시물 작성일 (2026-12-29 부분 갱신)
+published_date: 2026-12-29   # 게시판 최신 게시물 작성일 (2026-12-30 부분 갱신)
 source_url: https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000
 status: 현행
 verified:
-  date: 2026-12-29
+  date: 2026-12-30
   by: kb-fact-checker
   sources:
+    - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12772   # 2026-12-30
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000   # 2026-11-15 pageIndex=1~14 행 단위 대조, 2026-12-29 1쪽
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12765
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12764
@@ -52,7 +53,7 @@ verified:
 | P01 | [개인정보 처리방침 작성지침(2026.4. 개정)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12018) | 자율보호정책과 | 2026-04-23 | 12018 |
 | P05 | [가명정보 처리 가이드라인(2026.3. 개정)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11931) | 데이터안전정책과 | 2026-03-31 | 11931 |
 | P01 | [개인정보 처리방침 표준(안)(2026.2.)_파일수정게시('26.7.24.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11838) | 자율보호정책과 | 2026-02-27 | 11838 |
-| P01 | [개인정보 질의응답 모음집(2025.12.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11718) | 심사총괄담당관 | 2025-12-30 | 11718 |
+| P01, P03, P05, P06, P07, P09 | [한 눈에 보는 개인정보 보호법 Q&A(2026. 12.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12772) | 심사총괄담당관 | 2026-12-29 | 12772 |
 | P06 | [개인정보 영향평가 수행안내서(2025.10. 개정)_파일수정게시](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11680) | 개인정보보호위원회 | 2025-12-12 | 11680 |
 | P07 | [생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서(2025.8.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11439) | 개인정보보호정책과 | 2025-08-22 | 11439 |
 | P01 | [개인정보 처리 통합 안내서(2025.7.)_파일수정게시](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11352) | 개인정보보호정책과 | 2025-07-14 | 11352 |
@@ -105,6 +106,7 @@ verified:
 - 개인정보위 안내서 전체 목록(260731 기준) (2026-08-03, nttId 12353) → [개인정보위 안내서 전체 목록('26.10.30. 기준)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12605) (2026-10-30, nttId 12605). 사유: 같은 「안내서 전체 목록」의 이전 기준일(260731)
 - 개인정보관리 전문기관 지정심사 안내서 및 신청 관련 양식 (2025-03-26, nttId 11090) → [개인정보관리 전문기관 지정 안내서 및 신청 관련 양식](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12619) (2026-11-05, nttId 12619). 사유: 같은 자료의 직전판(2025-03-26). 12619 게시물이 2026년 개정본(일반·특수)과 2025년 발간본(중계·일반수신자)을 함께 싣고 있다는 점은 2026-11-13 검증 기록(kb/_pending/2026-11-13-pipc-guide-mydata-specialist-agency-2026.md)에 따름. 기관 표시는 아직 [현재 안내서]
 - 안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델 (2025-02-21, nttId 11014) → [같은 자료의 2026.12. 개정판](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12764) (2026-12-28, nttId 12764). 사유: 같은 자료의 직전판. 게시판 표시는 [과거 안내서](2026-12-29 확인)
+- 개인정보 질의응답 모음집(2025.12.) → 「한 눈에 보는 개인정보 보호법 Q&A(2026. 12.)」(12772). 원문 제·개정 이력상 같은 자료의 개정판. 이전 게시물(11718)은 게시판에서 내려감(2026-12-30 확인).
 
 ## 과거 안내서 (기관이 과거로 표시, 76건)
 
@@ -137,3 +139,4 @@ verified:
 
 - 2026-11-15 kb-fact-checker: 수정 후 통과. 안내서 게시판 1~14쪽(14쪽은 공지 3건만)을 다시 받아 129건(공지 3, 일반 126)을 행 단위로 대조 — 현재 안내서·기타 자료·과거 안내서 표 60행과 이전 판 제외 7건 모두 제목·담당 부서·게시일·nttId·게시판 표시가 일치(불일치 0). 교차 확인: 공식 전체 목록 첨부(hwpx, 42종)가 현재 안내서 표와 일치, 개인정보 포털 안내서 게시판과 보도자료(12609)로 제목·판 확인(위 「게시 정보」). 고친 것: effective_date 확인필요→해당없음, 가명정보 활용 우수사례집 2021~2024 4건을 이전 판 제외에서 기타 자료 표로 되돌림(연도별 별개 사례집), 과거 안내서 표 분류 `미분류`→코드, 연관 후보→연관(kb 파일 3건만). 12619↔11090 은 게시물 본문을 열어 같은 자료(전문기관 지정안내서 3편+일반수신자 등재 안내서+양식 3종)의 2026년 개정 게시본임을 확인. 게시 정보만 검증(각 안내서 PDF 본문은 열지 않음).
 - 2026-12-29 kb-fact-checker: 수정 후 통과(부분 갱신). 게시판 1쪽(전체 132건 = 2026-11-15 의 129건 + 12741·12764·12765)과 12765·12764·11014 게시물을 다시 열어 제목·부서·게시일·표시를 대조. 기존 문서와 비교해 바뀐 행은 신규 2행, 11014 의 이전 판 제외 이동, 건수 42→43 뿐임을 확인. 2~14쪽은 다시 보지 않음. 고친 것: 12741 미반영 사실을 게시 정보에 적음.
+- 2026-12-30 kb-fact-checker: 수정 후 통과(부분 갱신). 12772 게시물·첨부 대조, 개정판 관계 확인, 11718 이 게시판 전 쪽에 없음을 확인. 11718 행을 12772 행으로 교체(건수 유지). 다른 행은 다시 대조하지 않음.
