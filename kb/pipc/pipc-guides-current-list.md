@@ -5,13 +5,14 @@ doc_type: 가이드라인
 issuer: 개인정보보호위원회
 promulgation_no: 해당없음
 effective_date: 해당없음
-published_date: 2026-12-29   # 게시판 최신 게시물 작성일 (2026-12-30 부분 갱신)
+published_date: 2026-12-30   # 게시판 최신 게시물 작성일 (2026-12-31 부분 갱신)
 source_url: https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000
 status: 현행
 verified:
-  date: 2026-12-30
+  date: 2026-12-31
   by: kb-fact-checker
   sources:
+    - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12777   # 2026-12-31
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12772   # 2026-12-30
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000   # 2026-11-15 pageIndex=1~14 행 단위 대조, 2026-12-29 1쪽
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12765
@@ -35,10 +36,11 @@ verified:
 
 ## 현재 안내서
 
-이전 판 제외 규칙(아래 절)을 적용한 뒤의 목록 43건.
+이전 판 제외 규칙(아래 절)을 적용한 뒤의 목록 44건.
 
 | 분류 | 자료명 (게시판 제목 그대로) | 담당 부서 | 게시일 | nttId |
 |---|---|---|---|---|
+| P01 | [재난상황시 사망자, 유족 등 정보의 보호 및 이용 안내서](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12777) | 개인정보보호정책과 | 2026-12-30 | 12777 |
 | P07 | [에이전틱 AI 개인정보 처리 안내서](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12765) | 인공지능프라이버시팀 | 2026-12-28 | 12765 |
 | P07 | [안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12764) | 인공지능프라이버시팀 | 2026-12-28 | 12764 |
 | P04 | [개인정보관리 전문기관 지정 안내서 및 신청 관련 양식](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12619) | 범정부 마이데이터추진단 | 2026-11-05 | 12619 |
@@ -140,3 +142,4 @@ verified:
 - 2026-11-15 kb-fact-checker: 수정 후 통과. 안내서 게시판 1~14쪽(14쪽은 공지 3건만)을 다시 받아 129건(공지 3, 일반 126)을 행 단위로 대조 — 현재 안내서·기타 자료·과거 안내서 표 60행과 이전 판 제외 7건 모두 제목·담당 부서·게시일·nttId·게시판 표시가 일치(불일치 0). 교차 확인: 공식 전체 목록 첨부(hwpx, 42종)가 현재 안내서 표와 일치, 개인정보 포털 안내서 게시판과 보도자료(12609)로 제목·판 확인(위 「게시 정보」). 고친 것: effective_date 확인필요→해당없음, 가명정보 활용 우수사례집 2021~2024 4건을 이전 판 제외에서 기타 자료 표로 되돌림(연도별 별개 사례집), 과거 안내서 표 분류 `미분류`→코드, 연관 후보→연관(kb 파일 3건만). 12619↔11090 은 게시물 본문을 열어 같은 자료(전문기관 지정안내서 3편+일반수신자 등재 안내서+양식 3종)의 2026년 개정 게시본임을 확인. 게시 정보만 검증(각 안내서 PDF 본문은 열지 않음).
 - 2026-12-29 kb-fact-checker: 수정 후 통과(부분 갱신). 게시판 1쪽(전체 132건 = 2026-11-15 의 129건 + 12741·12764·12765)과 12765·12764·11014 게시물을 다시 열어 제목·부서·게시일·표시를 대조. 기존 문서와 비교해 바뀐 행은 신규 2행, 11014 의 이전 판 제외 이동, 건수 42→43 뿐임을 확인. 2~14쪽은 다시 보지 않음. 고친 것: 12741 미반영 사실을 게시 정보에 적음.
 - 2026-12-30 kb-fact-checker: 수정 후 통과(부분 갱신). 12772 게시물·첨부 대조, 개정판 관계 확인, 11718 이 게시판 전 쪽에 없음을 확인. 11718 행을 12772 행으로 교체(건수 유지). 다른 행은 다시 대조하지 않음.
+- 2026-12-31 kb-fact-checker: 부분 갱신. 12777 행 추가(게시판 1쪽 130번 행 대조, 1~13쪽에 이전 판 없음, 게시판 전체 133건). 다른 행은 다시 대조하지 않았다.
