@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73330
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-apache-tomcat-2026-12-17.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73330
-  attempts: 0
 ---
 
 # Apache 제품 보안 업데이트 권고 (Tomcat, 2026-12-17)
@@ -44,6 +38,3 @@ Apache 재단이 Apache Tomcat에서 발생하는 17건의 취약점(CVE-2026-13
 
 - kb/threats/kisa-apache-httpd-2026-11-12.md, kisa-apache-tomcat-fineract-2026-11-03.md (동일 제조사 이전 공지)
 
-## 검증 기록
-
-- 2026-12-31 KISA 보호나라 원문(nttId=73330) 직접 열람. 게시일(2026-12-17), 17건 CVE 번호·취약점 유형, 대표 표로 든 CVE-2026-133325·136989 각 3개 버전 구간(11.0.x/10.1.x/9.0.x)·해결 버전 모두 원문과 일치. 수정 없음. 나머지 15개 CVE 세부 버전은 초안대로 `확인필요`로 남김(반영 단계에서 전체 표 필요 시 원문 재확인).

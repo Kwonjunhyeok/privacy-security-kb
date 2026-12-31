@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759   # 본문과 첨부 PDF(붙임 위반 내역표)
-candidate:
-  kind: new
-  target_path: kb/pipc/pipc-disposition-2026-12-23-dell-international.md
-  found_at:
-    - https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759
-  attempts: 0
 ---
 
 # 개인정보위 처분 — 델인터내셔널㈜ 안전조치 의무 위반
@@ -50,7 +44,3 @@ candidate:
 - kb/laws/safety-measures-standard.md 제5조(접근 권한의 관리), 제6조(접근통제): API 권한 인증 부재, 이상 트래픽 미탐지. 보도자료는 고시 조문을 적지 않아 내용 기준 연결이다.
 - kb/isms-p/2-protection-measures.md 2.6.3 응용프로그램 접근, 2.11.3 이상행위 분석 및 모니터링 (내용 기준)
 
-## 검증 기록
-
-- 2026-12-31 kb-fact-checker: 보도자료 본문과 첨부 PDF 3쪽을 직접 열어 의결일(12. 23. 제25회 전체회의), 과징금 6억 3,400만 원, 공표명령, 16,420명, 유출 항목, 2024년 2월·4~5월, 최대 10만 배, 한 달 넘게 미탐지를 대조해 모두 일치.
-- 고친 것: 위반 조항 확인필요 → 보호법 제29조(붙임 표). effective_date → 의결일. 연관 후보 중 ISMS-P 항목을 특정하고 미확인 항목 삭제.

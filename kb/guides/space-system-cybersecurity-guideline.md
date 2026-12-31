@@ -16,14 +16,6 @@ verified:
   sources:
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvOBM6QuUIFKxH8r5jvZvGmpe3VZOUOS5rwCKxKeHSsdy   # 게시물 + 첨부 PDF(SHA-256 일치)
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNsYfHBDSvLeAA55UtgT6j6-A   # 목록 28건
-candidate:
-  kind: new
-  target_path: kb/guides/space-system-cybersecurity-guideline.md
-  found_at:
-    - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNsYfHBDSvLeAA55UtgT6j6-A   # 2026-12-31 목록 1쪽, 총 28건, 1번 행
-    - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvOBM6QuUIFKxH8r5jvZvGmpe3VZOUOS5rwCKxKeHSsdy   # 게시물 본문, SHA-256 7f6318fe…7867208
-    - 첨부 PDF 「우주시스템사이버보안가이드라인V2.0(2026.12).pdf」 표지·문서이력(History of Revision) — 2026-12-31 내려받아 해시 일치 확인(7f6318fe5a2f3a2ad46c9612ea0312f1328307c3cc7d4229cbcf7c9287867208)
-  attempts: 0
 ---
 
 # 우주시스템 사이버보안 가이드라인 V2.0
@@ -79,7 +71,3 @@ candidate:
 - kb/guides/ncsc-guides-current-list.md 의 V1.0(2025-09-09) — V2.0 으로 대체되는 이전 판
 - kb/guides/ncsc-guide-storage-media-disposal.md — 저장매체 폐기(국가정보원 지침)
 
-## 검증 기록
-
-- 2026-12-31 kb-fact-checker: 게시물과 첨부(188쪽)를 직접 받아 SHA-256 7f6318fe5a2f3a2ad46c9612ea0312f1328307c3cc7d4229cbcf7c9287867208 이 게시값과 같음을 확인. "문서이력(History of Revision)"의 V1.0→V2.0 변경점이 초안과 일치(시나리오 15→24개, 발사대·발사체, 위성통신단말). 제3장 제1·2절은 항목 수준으로 읽음.
-- 고친 것: V1.0 이 목록에 없다는 서술 → 15번에 게시 중. 확인필요였던 제1장 제2절~부록 요지를 채움. 저장소 관리용 메모와 관련성을 확인하지 못한 연관 후보 삭제.

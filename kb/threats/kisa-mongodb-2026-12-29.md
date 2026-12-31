@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73346
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-mongodb-2026-12-29.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73346
-  attempts: 0
 ---
 
 # MongoDB 제품 보안 업데이트 권고 (2026-12-29)
@@ -40,6 +34,3 @@ MongoDB社가 Ops Manager에서 발생하는 Improper Handling of Case Sensitivi
 
 - kb/threats/kisa-mongodb-2026-11-17.md, kisa-mongodb-server-2026-11.md (동일 제조사 이전 공지)
 
-## 검증 기록
-
-- 2026-12-31 KISA 보호나라 원문(nttId=73346) 직접 열람. 게시일(2026-12-29), CVE-2026-155101, 제품명(Ops Manager), 영향받는 버전(9.0.0 이상 9.0.3 미만, 8.0.0 이상 8.0.29 미만)·해결 버전(9.0.3 이상, 8.0.29 이상) 모두 원문과 일치. 수정 없음.

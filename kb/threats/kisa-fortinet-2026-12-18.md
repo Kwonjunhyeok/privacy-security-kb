@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73335
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-fortinet-2026-12-18.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73335
-  attempts: 0
 ---
 
 # Fortinet 제품 보안 업데이트 권고 (2026-12-18)
@@ -42,6 +36,3 @@ Fortinet社가 FortiWeb에서 발생하는 취약점(CVE-2026-142383)을 해결�
 
 - kb/threats/kisa-fortinet-2026-11-16.md, kisa-fortinet-2026-12-10.md (동일 제조사 이전 공지)
 
-## 검증 기록
-
-- KISA 보호나라 공지(nttId=73335)를 브라우저로 직접 열어 대조. 제목·게시일(2026-12-18)·CVE(CVE-2026-142383)·제품명(FortiWeb)·영향받는 버전·해결 버전 표가 원문과 모두 일치. 참고 링크(FortiGuard FG-IR-26-280, NVD)도 일치.

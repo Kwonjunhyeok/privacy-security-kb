@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73331
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-cisco-2026-12-17.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73331
-  attempts: 0
 ---
 
 # Cisco 제품 보안 업데이트 권고 (2026-12-17)
@@ -46,6 +40,3 @@ Cisco社가 Secure Firewall Adaptive Security Appliance(ASA), Secure Firewall Th
 
 - (신규 제조사, 기존 kb threats 에 Cisco 공지 없음)
 
-## 검증 기록
-
-- 2026-12-31 KISA 보호나라 원문(nttId=73331) 직접 열람. 게시일(2026-12-17), CVE-2026-131524(Heap-based Buffer Overflow)·CVE-2026-131525(Improper Restriction of Security Token Assignment) 및 표에 든 버전 구간·해결 버전 대부분 일치. 단, 초안이 "10.1.1-F-2 / 10.1.1-E-1 Hot Fix"를 FTD (200 Series) 한 행에 합쳐 적었으나 원문은 FTD (200 Series) → 10.1.1-F-2 Hot Fix, FTD (200 Series 외) → 10.1.1-E-1 Hot Fix로 별도 행이라 두 행으로 분리 수정.

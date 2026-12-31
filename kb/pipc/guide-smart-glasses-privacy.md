@@ -16,14 +16,6 @@ verified:
   sources:
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12741   # 게시물 + 첨부 PDF 42쪽
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742   # 공개 보도자료(2026-12-18)
-candidate:
-  kind: new
-  target_path: kb/pipc/guide-smart-glasses-privacy.md
-  found_at:
-    - https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12741
-    - https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000&pageIndex=1   # 2026-12-31 1쪽, 전체 133건, [현재 안내서] 표시 확인
-    - 첨부 PDF 「스마트 글래스 개인정보 보호 안내서」 표지 "2026. 12." (atchFileId=FILE_000000000561848, fileSn=1, hwpx·pdf 두 첨부 중 pdf)
-  attempts: 0
 ---
 
 # 스마트글래스 개인정보 보호 안내서
@@ -76,7 +68,3 @@ candidate:
 - kb/laws/safety-measures-standard.md 제5조~제8조 — 안내서 Ⅱ-4·Ⅱ-5가 직접 인용
 - kb/laws/pipa.md 제25조의2 등
 
-## 검증 기록
-
-- 2026-12-31 kb-fact-checker: 게시물과 첨부 PDF(42쪽, sha256 af4b9da7…ff8e2)를 직접 받아 전문을 읽음. 제목·작성일·부서·판·목차 일치. P07(영상기기·생체정보·위치정보·AI) 분류 적절.
-- 고친 것: 확인필요였던 Ⅱ-2~5, Ⅲ, Ⅳ 요지를 원문에서 채움. "수시 개정" → "유연하게 운영". 인용 조문을 원문대로 다시 정리하고 근거 없는 ISMS-P 연관 후보 삭제.

@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73343
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-vmware-2026-12-22.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73343
-  attempts: 0
 ---
 
 # VMware 제품 보안 업데이트 권고 (2026-12-22)
@@ -55,6 +49,3 @@ Broadcom社가 VMware ESX, Workstation, Fusion, Cloud Foundation, Telco Cloud Pl
 
 - kb/threats/kisa-vmware-2026-11-20.md (동일 제조사 이전 공지)
 
-## 검증 기록
-
-- KISA 보호나라 공지(nttId=73343)를 브라우저로 직접 열어 대조. 제목·게시일(2026-12-22) 일치. 원문에는 CVE-2026-149556~149562, 149565~149568 총 11건이 나열되어 있으나 초안은 "10건"으로 적어 **11건으로 수정**했다. 또한 CVE-2026-149559~149561(Link Following/Improper Privilege Management/Untrusted Search Path)은 원문상 "VMware Workstation(Windows)"에만 해당하고 Fusion은 포함되지 않는데, 초안이 "Workstation/Fusion 대상"으로 뭉뚱그려 적어 **대상 제품을 바로잡았다**(149557·149558은 Workstation/Fusion 둘 다 맞음, 149562는 Workstation만 맞음). "대표" 표의 5개 행(CVE-2026-149556, ESX 3개 버전대+Workstation/Fusion 26H1→26H2+Cloud Foundation)은 원문과 일치.

@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73345
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-holiday-cyberattack-advisory-2026-12-24.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73345
-  attempts: 0
 ---
 
 # 연말연시·설 연휴 기간 사이버공격 대비 주의사항
@@ -41,6 +35,3 @@ candidate:
 - kb/threats/threat-cyber-alert-level-2026-10-22.md (사이버위기 경보단계 '주의')
 - kb/threats/threat-kisa-enterprise-hardening-2026-09-10.md (추석 연휴 대비 기업 보안강화 권고 — 같은 유형의 명절 대비 공지)
 
-## 검증 기록
-
-- KISA 보호나라 공지(nttId=73345)를 브라우저로 직접 열어 대조. 제목 "연말연시·설 연휴 기간 사이버공격 대비 주의사항", 게시일 2026-12-24 일치. 본문(기업편 ①~⑥, 개인편 ①~③)의 요지가 초안과 모두 일치. threats 는 A 출처 1곳 허용 규정에 따라 보호나라 원문 1곳으로 검증 충족.

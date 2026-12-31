@@ -16,14 +16,6 @@ verified:
   sources:
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvEIT2aMCuwtvjVjwG2unnp1G-Wj4uM4WUQoYmZG08NVG   # 게시물 + 첨부 PDF(SHA-256 일치)
     - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNsYfHBDSvLeAA55UtgT6j6-A   # 목록 28건
-candidate:
-  kind: new
-  target_path: kb/guides/ncsc-guide-storage-media-disposal.md
-  found_at:
-    - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNsYfHBDSvLeAA55UtgT6j6-A   # 지침·가이드 목록(26건, 2번)
-    - https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvEIT2aMCuwtvjVjwG2unnp1G-Wj4uM4WUQoYmZG08NVG   # 게시물 본문, 첨부 sha256 4bddaf39…c5c11c 게시
-    - "2026-12-16 kb-fact-checker 보류: 게시물 제목·작성일·본문 문구·해시값은 일치하나 첨부 PDF 다운로드가 0바이트로 응답해 전문(목적·조문 요지) 대조 불가"
-  attempts: 1
 ---
 
 # 저장매체 보안관리 및 불용처리 지침(2026.12.1부)
@@ -96,8 +88,3 @@ candidate:
 - kb/guides/ncsc-guides-current-list.md 의 「국가 사이버보안 기본지침(5.1부 개정) 안내」 — 상위 근거 지침
 - kb/isms-p/2-protection-measures.md 2.9.7 정보자산의 재사용 및 폐기, 2.10.7 보조저장매체 관리 — 같은 주제(이 지침의 적용 대상은 각급기관)
 
-## 검증 기록
-
-- 2026-12-16 kb-fact-checker (1회, 보류): 게시 정보는 일치했으나 첨부가 0바이트로 내려와 전문을 대조하지 못함.
-- 2026-12-31 kb-fact-checker (2회, 통과): 첨부 393,506바이트를 정상 수신, SHA-256 이 게시값과 일치. 제1~18조, 서식, 질의응답 전문을 읽고 대조. 보류 사유 해소.
-- 고친 것: 분량 25쪽 → PDF 28쪽. 목록 번호 갱신. 제4장과 질의응답 요지를 채움. 삭제 기준을 표로 바꾸고 제4조를 "도입할 수 있음"으로 바로잡음.

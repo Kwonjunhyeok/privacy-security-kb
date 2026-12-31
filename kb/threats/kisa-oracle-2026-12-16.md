@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73329
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-oracle-2026-12-16.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73329
-  attempts: 0
 ---
 
 # Oracle 제품 보안 업데이트 권고 (2026-12-16)
@@ -42,6 +36,3 @@ Oracle社가 Oracle Database Server에서 발생하는 Improper Access Control �
 
 - kb/threats/kisa-oracle-2026-11.md (동일 제조사 이전 공지)
 
-## 검증 기록
-
-- KISA 보호나라 공지(nttId=73329)를 브라우저로 직접 열어 대조. 제목·게시일(2026-12-16)·CVE(CVE-2026-127507)·제품명(Database Server)·영향받는 버전(19.3~19.32, 21.3~21.24, 23.4.0~23.26.3)·해결 방안 표가 원문과 모두 일치. 참고 링크(Oracle cspudec2026, NVD)도 일치.

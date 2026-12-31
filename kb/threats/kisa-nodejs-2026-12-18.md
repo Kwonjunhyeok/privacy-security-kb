@@ -13,12 +13,6 @@ verified:
   by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73337
-candidate:
-  kind: new
-  target_path: kb/threats/kisa-nodejs-2026-12-18.md
-  found_at:
-    - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73337
-  attempts: 0
 ---
 
 # Node.js 제품 보안 업데이트 권고 (2026-12-18)
@@ -39,6 +33,3 @@ OpenJS 재단이 Node.js에서 발생하는 Use After Free 취약점(CVE-2026-14
 
 - kb/threats/kisa-nodejs-november-2026.md, 2026-10-nodejs-security-update.md (동일 제품 이전 공지)
 
-## 검증 기록
-
-- 2026-12-31 KISA 보호나라 원문(nttId=73337) 직접 열람. 게시일(2026-12-18), CVE-2026-143945, 영향받는 버전(26.0.0 이상 26.15.1 미만)·해결 버전(26.15.1 이상) 모두 원문과 일치. 수정 없음.
