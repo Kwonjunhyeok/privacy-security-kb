@@ -343,5 +343,17 @@
 },
 "개인정보처리방침|149,150,149,150|https://www.msit.go.kr/contents/cont.do?sCode=user&mPid=149&mId=150": {
 "title": "개인정보처리방침"
+},
+"'; sHtml+= unescape(ctgryHtml); sHtml+= unescape('외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간'); sHtml+= newHtml; // sHtml+= '|3188177,3188177": {
+"title": "'; sHtml+= unescape(ctgryHtml); sHtml+= unescape('외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간'); sHtml+= newHtml; // sHtml+= '"
+},
+"외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간|3188177,3188177": {
+"title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간"
+},
+"'; sHtml+= unescape(ctgryHtml); sHtml+= unescape('공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련'); sHtml+= newHtml; // sHtml+= '|3188168,3188168": {
+"title": "'; sHtml+= unescape(ctgryHtml); sHtml+= unescape('공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련'); sHtml+= newHtml; // sHtml+= '"
+},
+"공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련|3188168,3188168": {
+"title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련"
 }
 }
