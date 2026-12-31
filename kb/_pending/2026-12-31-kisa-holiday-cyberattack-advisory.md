@@ -9,8 +9,8 @@ published_date: 2026-12-24
 source_url: https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73345
 status: 현행
 verified:
-  date:
-  by:
+  date: 2026-12-31
+  by: kb-fact-checker
   sources:
     - https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73345
 candidate:
@@ -36,7 +36,11 @@ candidate:
 3. 랜섬웨어 감염 예방 — 외부 노출 시스템 현황 파악·불필요 연결 차단, 가상화·백업 관리 콘솔 외부 노출 차단(관리계정 분리), 불가피한 외부 접속은 IP·단말 제한+MFA, 네트워크 분리 저장소 백업 및 복구 가능 여부 점검
 4. 공급망(협력사) 해킹 및 해킹메일 주의 — 협력사 계정·권한 최소화 및 계약종료 시 즉시 회수, 유지보수 원격접속 필요시만 허용, 발신자 확인 및 미상 첨부파일 열람 금지, 의심 URL 클릭 자제, 문서 아이콘 위장 실행파일(.exe) 주의
 
-## 연관 후보
+## 연관
 
 - kb/threats/threat-cyber-alert-level-2026-10-22.md (사이버위기 경보단계 '주의')
 - kb/threats/threat-kisa-enterprise-hardening-2026-09-10.md (추석 연휴 대비 기업 보안강화 권고 — 같은 유형의 명절 대비 공지)
+
+## 검증 기록
+
+- KISA 보호나라 공지(nttId=73345)를 브라우저로 직접 열어 대조. 제목 "연말연시·설 연휴 기간 사이버공격 대비 주의사항", 게시일 2026-12-24 일치. 본문(기업편 ①~⑥, 개인편 ①~③)의 요지가 초안과 모두 일치. threats 는 A 출처 1곳 허용 규정에 따라 보호나라 원문 1곳으로 검증 충족.
