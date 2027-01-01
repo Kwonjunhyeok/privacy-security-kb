@@ -17,6 +17,7 @@ ISMS-P 인증기준 항목을 축으로 관련 법 조항, 가이드, 처분 사
 | - | 개인정보 보호법 제29조·제33조 ([pipa](laws/pipa.md)) ↔ 안전성 확보조치 기준 제4조·제18조 ([safety-measures-standard](laws/safety-measures-standard.md)) | [AI 프라이버시 리스크 관리 모델(2026.12. 개정)](pipc/pipc-guide-ai-privacy-risk-model.md) ↔ [영향평가 수행안내서](pipc/pipc-guide-pia-manual.md) | - | - |
 | - | 개인정보 보호법 제28조의2~제28조의5 ([pipa](laws/pipa.md)) | [가명정보 처리 가이드라인(2026.3.)](pipc/pseudonymization-guideline.md) | - | - |
 | - | 개인정보 보호법 제28조의8제1항제5호, 제28조의9 ([pipa](laws/pipa.md)) | - | - | - |
+| - | 개인정보 보호법 제28조의2~제28조의5, 제64조의2제1항제6호 ([pipa](laws/pipa.md)) ↔ 시행령 제29조의5 ([pipa-enforcement-decree](laws/pipa-enforcement-decree.md)) ↔ 안전성 확보조치 기준 제4조제4항 ([safety-measures-standard](laws/safety-measures-standard.md)) | [공공기관 가명정보 제공 실무안내서](pipc/pipc-guide-public-pseudonym-provision.md) ↔ [가명정보 처리 가이드라인(2026.3.)](pipc/pseudonymization-guideline.md) | - | - |
 | - | 개인정보 보호법 제25조의2 ([pipa](laws/pipa.md)) ↔ 안전성 확보조치 기준 제5조~제8조 ([safety-measures-standard](laws/safety-measures-standard.md)) | [스마트글래스 개인정보 보호 안내서](pipc/guide-smart-glasses-privacy.md) | - | [스마트 글래스 이용 시 유의사항](threats/2026-11-09-pipc-smart-glasses.md) |
 | - | 개인정보 보호법 제16조·제21조·제26조·제29조 ([pipa](laws/pipa.md)) | - | - | [외부 설문도구 이용 시 준수사항](threats/2026-10-16-pipc-external-survey-tools.md) |
 | - | 개인정보 보호법 제28조의12~제28조의15 (시행예정, [pipa-amendment-21910](laws/pipa-amendment-21910.md)) ↔ 현행 제18조~제25조의2, 제30조 ([pipa](laws/pipa.md)) | - | - | - |

@@ -1,6 +1,6 @@
 ﻿# 지식베이스 목록
 
-마지막 갱신: 2026-12-31 (주간 전수 점검: 검증 15건 — 통과 6, 수정 후 통과 9, 보류 0, 기각 0. reports/2026-12-31.md)
+마지막 갱신: 2027-01-01 (신규 자료 반영, 이슈 #27: 검증 1건 — 수정 후 통과 1. reports/2027-01-01.md)
 
 시행예정 문서(laws/pipa-amendment-21910.md)는 2027-03-09 전까지 현행 근거가 아니다. 현행 개인정보 보호법은 laws/pipa.md(법률 제21445호)다.
 
@@ -62,6 +62,7 @@
 | pipc | [에이전틱 AI 개인정보 처리 안내서](pipc/pipc-guide-agentic-ai-privacy.md) | 가이드라인 | - | 게시 2026-12-28 | 2026-12-29 |
 | pipc | [안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델](pipc/pipc-guide-ai-privacy-risk-model.md) | 가이드라인 | - | 게시 2026-12-28 | 2026-12-29 |
 | pipc | [한 눈에 보는 개인정보 보호법 Q&A(2026. 12.)](pipc/pipc-guide-privacy-act-qna.md) | 가이드라인 | - | 게시 2026-12-29 | 2026-12-30 |
+| pipc | [공공기관 가명정보 제공 실무안내서](pipc/pipc-guide-public-pseudonym-provision.md) | 가이드라인 | - | 게시 2026-12-31 | 2027-01-01 |
 | pipc | [재난상황시 사망자, 유족 등 정보의 보호 및 이용 안내서](pipc/pipc-guide-disaster-deceased-info.md) | 가이드라인 | - | 게시 2026-12-30 | 2026-12-31 |
 | pipc | [스마트글래스 개인정보 보호 안내서](pipc/guide-smart-glasses-privacy.md) | 가이드라인 | - | 게시 2026-12-18 | 2026-12-31 |
 | pipc | [개인정보위 처분 — 델인터내셔널㈜ 안전조치 의무 위반 (과징금 6억 3,400만 원)](pipc/pipc-disposition-2026-12-23-dell-international.md) | 처분 | - | 의결 2026-12-23, 게시 2026-12-24 | 2026-12-31 |

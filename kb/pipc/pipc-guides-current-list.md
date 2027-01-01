@@ -5,13 +5,14 @@ doc_type: 가이드라인
 issuer: 개인정보보호위원회
 promulgation_no: 해당없음
 effective_date: 해당없음
-published_date: 2026-12-30   # 게시판 최신 게시물 작성일 (2026-12-31 부분 갱신)
+published_date: 2026-12-31   # 게시판 최신 게시물 작성일 (2027-01-01 부분 갱신)
 source_url: https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000
 status: 현행
 verified:
-  date: 2026-12-31
+  date: 2027-01-01
   by: kb-fact-checker
   sources:
+    - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12788   # 2027-01-01
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12777   # 2026-12-31
     - https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12772   # 2026-12-30
     - https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000   # 2026-11-15 pageIndex=1~14 행 단위 대조, 2026-12-29 1쪽
@@ -35,10 +36,11 @@ verified:
 
 ## 현재 안내서
 
-이전 판 제외 규칙(아래 절)을 적용한 뒤의 목록 45건(2026-12-31 스마트글래스 개인정보 보호 안내서 1건 추가).
+이전 판 제외 규칙(아래 절)을 적용한 뒤의 목록 46건(2026-12-31 스마트글래스 개인정보 보호 안내서 1건, 2027-01-01 공공기관 가명정보 제공 실무안내서 1건 추가).
 
 | 분류 | 자료명 (게시판 제목 그대로) | 담당 부서 | 게시일 | nttId |
 |---|---|---|---|---|
+| P05, P09 | [공공기관 가명정보 제공 실무안내서](https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12788) | 데이터안전정책과 | 2026-12-31 | 12788 |
 | P01 | [재난상황시 사망자, 유족 등 정보의 보호 및 이용 안내서](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12777) | 개인정보보호정책과 | 2026-12-30 | 12777 |
 | P07 | [에이전틱 AI 개인정보 처리 안내서](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12765) | 인공지능프라이버시팀 | 2026-12-28 | 12765 |
 | P07 | [안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12764) | 인공지능프라이버시팀 | 2026-12-28 | 12764 |
@@ -79,7 +81,7 @@ verified:
 | P05 | [합성데이터 생성 참조모델('24.5.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10201) | 개인정보보호위원회 | 2024-05-30 | 10201 |
 | P01 | [해외사업자의 개인정보 보호법 적용 안내서(2024.4.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10059) | 조사1과 | 2024-04-04 | 10059 |
 | P03 | [개인정보 손해배상책임 보장제도 안내서(2024.3.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10024) | 개인정보보호정책과 | 2024-03-27 | 10024 |
-| P05, P09 | [공공분야 가명정보 제공 실무안내서(21.1.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9934) | 개인정보보호위원회 | 2024-02-19 | 9934 |
+| P05, P09 | [공공분야 가명정보 제공 실무안내서(21.1.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9934) — 12788과 별개 자료(게시판 현재 안내서 표시). 2021년 법령 기준이라 2026.12. 안내서 우선 참고 | 개인정보보호위원회 | 2024-02-19 | 9934 |
 | S01 | [정보보호 및 개인정보보호 관리체계(ISMS-P) 인증기준 안내서](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9862) | 자율보호정책과 | 2024-01-17 | 9862 |
 | P06, P09 | [자율규제 참여 단체사를 위한 업종별 개인정보 처리 가이드(학원업/호텔업/공인중개사업)('20.12.개정)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=7054) | 자율보호정책과 | 2020-12-31 | 7054 |
 | P06, P09 | [자율규제단체 참여사를 위한 업종별 개인정보 처리 가이드(대중골프장업, 렌터카업, 여행업)('20.12.개정)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=7053) | 자율보호정책과 | 2020-12-31 | 7053 |
@@ -143,3 +145,4 @@ verified:
 - 2026-12-29 kb-fact-checker: 수정 후 통과(부분 갱신). 게시판 1쪽(전체 132건 = 2026-11-15 의 129건 + 12741·12764·12765)과 12765·12764·11014 게시물을 다시 열어 제목·부서·게시일·표시를 대조. 기존 문서와 비교해 바뀐 행은 신규 2행, 11014 의 이전 판 제외 이동, 건수 42→43 뿐임을 확인. 2~14쪽은 다시 보지 않음. 고친 것: 12741 미반영 사실을 게시 정보에 적음.
 - 2026-12-30 kb-fact-checker: 수정 후 통과(부분 갱신). 12772 게시물·첨부 대조, 개정판 관계 확인, 11718 이 게시판 전 쪽에 없음을 확인. 11718 행을 12772 행으로 교체(건수 유지). 다른 행은 다시 대조하지 않음.
 - 2026-12-31 kb-fact-checker: 부분 갱신. 12777 행 추가(게시판 1쪽 130번 행 대조, 1~13쪽에 이전 판 없음, 게시판 전체 133건). 다른 행은 다시 대조하지 않았다.
+- 2027-01-01 kb-fact-checker: 부분 갱신. 12788 행 추가. 9934(21.1.)는 별개 자료로 판정해 함께 둔다. 다른 행은 다시 대조하지 않았다.

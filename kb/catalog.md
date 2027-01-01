@@ -1,6 +1,6 @@
 # 분류별 자료 목록
 
-마지막 갱신: 2026-12-31 (주간 전수 점검: 스마트글래스 개인정보 보호 안내서(P07), 우주시스템 사이버보안 가이드라인 V2.0(S08), 저장매체 보안관리 및 불용처리 지침(S09, S03) 신규 반영)
+마지막 갱신: 2027-01-01 (신규 자료 반영: 공공기관 가명정보 제공 실무안내서(P05, P09), 이슈 #27)
 
 가이드·안내서·정책자료를 `kb/topics.md` 의 분류별로 모은 목록이다. 검증을 통과해 `kb/` 에 들어온 문서만 적는다. `UPDATE.md` 4단계에서 기관별 현행 목록 문서와 개별 문서 frontmatter(`topics`, `edition`, `published_date`)로 다시 만든다.
 
@@ -47,6 +47,7 @@
 | P04 | [전 분야 마이데이터 전송 절차 및 기술 가이드라인(마이데이터 표준 API 규격 및 명세 포함)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=11106) | 개인정보보호위원회 | 확인필요 | 2025-04-02 | 목록만 | 2026-11-15 |
 | P04 | [인터넷 자기게시물 접근배제요청권 안내서(2024.12.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10895) | 개인정보보호위원회 | 2024.12. | 2024-12-30 | 목록만 | 2026-11-15 |
 | P04 | [자동화된 결정에 대한 정보주체의 권리 안내서(2024.9.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10613) | 개인정보보호위원회 | 2024.9. | 2024-09-26 | 목록만 | 2026-11-15 |
+| P05, P09 | [공공기관 가명정보 제공 실무안내서](pipc/pipc-guide-public-pseudonym-provision.md) | 개인정보보호위원회 | 2026.12. | 2026-12-31 | 있음 | 2027-01-01 |
 | P05 | [2025 가명정보 활용 우수사례집](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12504) | 개인정보보호위원회 | 확인필요 | 2026-09-16 | 목록만 | 2026-11-15 |
 | P05, P09 | [보건의료데이터 활용 가이드라인(2025.12.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12183) | 개인정보보호위원회 | 2025.12. | 2026-06-15 | 목록만 | 2026-11-15 |
 | P05 | [가명정보 처리 가이드라인(2026.3. 개정)](pipc/pseudonymization-guideline.md) | 개인정보보호위원회 | 2026.3. 개정 | 2026-03-31 | 있음 | 2026-11-15 |
@@ -55,7 +56,7 @@
 | P05, P09 | [교육분야 가명·익명정보 처리 가이드라인(2024.8.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10425) | 개인정보보호위원회 | 2024.8. | 2024-08-14 | 목록만 | 2026-11-15 |
 | P05 | [합성데이터 생성 참조모델('24.5.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10201) | 개인정보보호위원회 | '24.5. | 2024-05-30 | 목록만 | 2026-11-15 |
 | P05 | [2023 가명정보 활용 우수사례집](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9962) | 개인정보보호위원회 | 확인필요 | 2024-03-04 | 목록만 | 2026-11-15 |
-| P05, P09 | [공공분야 가명정보 제공 실무안내서(21.1.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9934) | 개인정보보호위원회 | 21.1. | 2024-02-19 | 목록만 | 2026-11-15 |
+| P05, P09 | [공공분야 가명정보 제공 실무안내서(21.1.)](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=9934) — 12788과 별개 자료(게시판 현재 안내서 표시). 2021년 법령 기준이라 2026.12. 안내서 우선 참고 | 개인정보보호위원회 | 21.1. | 2024-02-19 | 목록만 | 2026-11-15 |
 | P05 | [2022 가명정보 활용 우수사례집](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=8718) | 개인정보보호위원회 | 확인필요 | 2023-03-27 | 목록만 | 2026-11-15 |
 | P05 | [2021 가명정보 활용 우수사례집](https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=7858) | 개인정보보호위원회 | 확인필요 | 2022-02-11 | 목록만 | 2026-11-15 |
 | P05 | [개인정보 비식별조치 가이드라인 발간](https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=1300743) ⚠ 이전 판 가능성 | 과학기술정보통신부 보도자료 | 확인필요 | 2016-07-01 | 목록만 | 2026-11-15 |
